@@ -3,6 +3,8 @@
 
 [Vidéo d'aperçu en 5 minutes](https://youtu.be/nkRVwUYoVZw)
 
+<a href="https://youtu.be/yue0-xfUyKo"><img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-illustration-4e.png" width="350"></a> <a href="https://youtu.be/yue0-xfUyKo"></a>
+
 <a href="https://youtu.be/yue0-xfUyKo"><img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1105.jpg" width="350"></a>
 
 Le jeu « Terre de Barons » (anciennement « Donjons et Barons ») est un jeu de plateau d’atmosphère féodale pour 2 à 4 joueurs, incarnant des barons, qui s’opposent dans la construction de donjons sur des terres aux richesses renouvelées à chaque partie.
