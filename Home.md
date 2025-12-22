@@ -3,7 +3,7 @@
 
 [Vidéo d'aperçu en 5 minutes](https://youtu.be/nkRVwUYoVZw)
 
-<a href="https://youtu.be/yue0-xfUyKo"><img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-illustration-4e.png" width="350"></a>
+<a href="https://youtu.be/nkRVwUYoVZw"><img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-illustration-4e.png" width="350"></a>
 
 <a href="https://youtu.be/nkRVwUYoVZw"><img src="https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-2025-1105.jpg" width="350"></a>
 
