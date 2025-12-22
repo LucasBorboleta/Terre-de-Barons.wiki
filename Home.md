@@ -52,5 +52,8 @@ Le concept de blocage des communications avec le commandement est inspiré du «
 
 ![](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/la-boite-donjons-et-barons-2025-1004-1906.jpg)
 
+![](https://github.com/LucasBorboleta/Donjons-et-Barons/blob/main/pictures/Terre-de-Barons-illustration-4e.png)
+
+
 
 
