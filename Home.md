@@ -7,11 +7,11 @@ Qui s’imposera comme le Baron le plus puissant ? Êtes-vous prêt pour une ave
 
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/raw/main/pictures/Terre-de-Barons-1.jpg" style="zoom:100%;" />
 
-Voir situations de jeu sur les [photos](#Photos) ci-dessous. Voir le fichier "[PDF](./Terre-de-Barons-les-regles.pdf)" pour les **règles détaillées**.
+Voir situations de jeu sur les [photos](#Photos) ci-dessous. Voir le fichier "[PDF](https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/Terre-de-Barons-les-regles.pdf)" pour les **règles détaillées**.
 
 Ce projet est en phase avancée de test.
 
-<img src="./pictures/Tabletopia-Logo.png" width="100"/>[Playtest "Land of Barons" on Tabletopia](https://tabletopia.com/games/land-of-barons-4zur8p/680x340) 
+<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Tabletopia-Logo.png" width="100"/>[Playtest "Land of Barons" on Tabletopia](https://tabletopia.com/games/land-of-barons-4zur8p/680x340) 
 
 ## Informations générales
 
@@ -21,7 +21,7 @@ Ce projet est en phase avancée de test.
 | **Durée**             | 60 minutes      |      |      | Tactique   |      |      | Chaîne de commandement |
 | **Public**            | Joueurs initiés |      |      | Logistique |      |      | Gestion de main        |
 
-![](./pictures/CC-BY-NC-SA.png) *Terre de Barons (anciennement Donjons et Barons) , règles d'un jeu pour 2 à 4 joueurs.
+![](https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/CC-BY-NC-SA.png) *Terre de Barons (anciennement Donjons et Barons) , règles d'un jeu pour 2 à 4 joueurs.
 Copyright (C) 2023 [lucas.borboleta@free.fr](mailto:lucas.borboleta@free.fr) ; licence Creative Commons BY-NC-SA*
 
 ## Anecdote
