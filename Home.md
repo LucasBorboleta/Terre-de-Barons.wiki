@@ -7,7 +7,7 @@ Qui s’imposera comme le Baron le plus puissant ? Êtes-vous prêt pour une ave
 
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/raw/main/pictures/Terre-de-Barons-1.jpg" style="zoom:100%;" />
 
-Voir situations de jeu sur les [photos](#Photos) ci-dessous. Voir le fichier "[PDF](https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/Terre-de-Barons-les-regles.pdf)" pour les **règles détaillées**.
+Voir situations de jeu sur les [photos](#Photos) ci-dessous. Voir le fichier "[PDF](https://drive.google.com/file/d/1bsxhDjSiEsdV8x6iKRLDXEE4jwxUisI-/view?usp=sharing)" pour les **règles détaillées**.
 
 Ce projet est en phase avancée de test.
 
