@@ -2,6 +2,8 @@
 
 Voir situations de jeu sur les [photos](#Photos) ci-dessous. Voir le fichier "[PDF](https://drive.google.com/file/d/1bsxhDjSiEsdV8x6iKRLDXEE4jwxUisI-/view?usp=sharing)" pour les **règles détaillées**.
 
+Ce projet est en phase avancée de test.
+
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Tabletopia-Logo.png" width="100px"/>[Playtest "Land of Barons" on Tabletopia](https://tabletopia.com/games/land-of-barons-4zur8p/680x340) 
 
 Dans Terre de Barons, vous incarnez un stratège médiéval engagé dans la **conquête de terres disputées**. Sur un plateau modulaire renouvelé à chaque partie, vos actions sont dictées par la **gestion des cartes de votre deck**.
@@ -11,9 +13,6 @@ Vos Officiers — un **Baron** et ses **Chevaliers** — parcourent le terrain p
 Qui s’imposera comme le Baron le plus puissant ? Êtes-vous prêt pour une aventure épique où se mêlent **stratégie**, **tactique** et **prise de risque** ?
 
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/raw/main/pictures/Terre-de-Barons-1.jpg" style="zoom:100%;" />
-
-
-Ce projet est en phase avancée de test.
 
 ## Informations générales
 
