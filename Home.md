@@ -1,6 +1,7 @@
 # Terre de Barons : les règles du jeu
 
 Voir situations de jeu sur les [photos](#Photos) ci-dessous. Voir le fichier "[PDF](https://drive.google.com/file/d/1bsxhDjSiEsdV8x6iKRLDXEE4jwxUisI-/view?usp=sharing)" pour les **règles détaillées**.
+
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Tabletopia-Logo.png" width="100"/>[Playtest "Land of Barons" on Tabletopia](https://tabletopia.com/games/land-of-barons-4zur8p/680x340) 
 
 Dans Terre de Barons, vous incarnez un stratège médiéval engagé dans la **conquête de terres disputées**. Sur un plateau modulaire renouvelé à chaque partie, vos actions sont dictées par la **gestion des cartes de votre deck**.
