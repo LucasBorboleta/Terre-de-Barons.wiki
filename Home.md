@@ -1,6 +1,6 @@
 # Terre de Barons : les règles du jeu
 
-Voir situations de jeu sur les [photos](#Photos) ci-dessous. Voir cette [vidéo](https://youtu.be/a39c2wJPorA)" pour un **aperçu des règles en 5 mn**. Voir le fichier "[PDF](https://drive.google.com/file/d/12pKLdFQN023Hddk8rISrY7qHFwkDYA6S/view?usp=sharing)" pour les **règles détaillées**. Read the "[PDF](./Land-of-Barons-the-Rules.pdf)" **rulebook** in **English**
+Voir situations de jeu sur les [photos](#Photos) ci-dessous. Voir cette [vidéo](https://youtu.be/a39c2wJPorA)" pour un **aperçu des règles en 5 mn**. Voir le fichier "[PDF](https://drive.google.com/file/d/12pKLdFQN023Hddk8rISrY7qHFwkDYA6S/view?usp=sharing)" pour les **règles détaillées**. Read the "[PDF](https://drive.google.com/file/d/1vBgQnmKNBaD3fZSIFRiEUpdD9qlsEZl_/view?usp=sharing)" **rulebook** in **English**
 
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Tabletopia-Logo.png" width="100px"/> [Playtest "Land of Barons" on Tabletopia](https://tabletopia.com/games/land-of-barons-fdva5w/680x340) (setup français + English setup)
 
