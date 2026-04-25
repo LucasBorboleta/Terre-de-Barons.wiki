@@ -24,6 +24,8 @@ Troop maneuvers can spark decisive battles, while the strategic placement of you
 
 Who will emerge as the most powerful Baron? Are you ready for an epic adventure where strategy, tactics, and risk-taking collide?
 
+This project is in advanced playtesting.
+
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/raw/main/pictures/Terre-de-Barons-1.jpg" style="zoom:100%;" />
 
 ## Informations générales
