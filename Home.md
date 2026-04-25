@@ -14,6 +14,14 @@ Qui s’imposera comme le Baron le plus puissant ? Êtes-vous prêt pour une ave
 
 Ce projet est en phase avancée de test.
 
+In **The Land of Barons**, you play as a **Liege Lord** engaged in the conquest of fractured provinces. Across a domain that takes shape with every battle, your orders are driven by the strategic management of your cards.
+
+Your Lords — your **Baron** and his **Liege Knights** — roam the land to manage your army's logistics: they recruit **Troops**, move your battalions, and order the construction of **Keeps**, the pillars of your conquest.
+
+Troop maneuvers can spark decisive battles, while the strategic placement of your Knights allows you to lock down enemy positions and restrict your rivals' orders.
+
+Who will emerge as the most powerful Baron? Are you ready for an epic adventure where strategy, tactics, and risk-taking collide?
+
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/raw/main/pictures/Terre-de-Barons-1.jpg" style="zoom:100%;" />
 
 ## Informations générales
