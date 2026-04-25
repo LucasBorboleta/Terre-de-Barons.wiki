@@ -32,11 +32,11 @@ Le concept du choix d'un ordre de dispersion/concentration/recrutement depuis un
 
 ## Photos
 
-<img src="https://github.com/LucasBorboleta/Terre-de-Barons/raw/main/pictures/Terre-de-Barons-Situations/Terre-de-Barons-Situations-2026-0312-1347-19.jpg" style="zoom:100%;" />
+<img src="https://github.com/LucasBorboleta/Terre-de-Barons/raw/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-19.jpg" style="zoom:100%;" />
 
-<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Terre-de-Barons-Situations/Terre-de-Barons-Situations-2026-0312-1347-07.jpg" style="zoom:100%;" />
+<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-07.jpg" style="zoom:100%;" />
 
-<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Terre-de-Barons-Situations/Terre-de-Barons-Situations-2026-0312-1347-30.jpg" style="zoom:100%;" />
+<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-30.jpg" style="zoom:100%;" />
 
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/logo-5.png" style="zoom:100%;"  />
 
