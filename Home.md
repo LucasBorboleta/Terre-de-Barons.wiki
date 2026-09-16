@@ -2,7 +2,7 @@
 
 *Ce projet est en phase avancée de test. / This project is in advanced playtesting.*
 
-<img src="https://github.com/LucasBorboleta/Terre-de-Barons/tree/main/pictures/Terre-de-Barons-1.jpg" style="zoom:100%;" alt="Terre de Barons" />
+<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Terre-de-Barons-1.jpg" style="zoom:100%;" alt="Terre de Barons" />
 
 ## 🇫🇷 L'essentiel du jeu
 
@@ -25,11 +25,11 @@ The game ends with an immediate victory if a player establishes Supremacy (18 po
 ## 📥 Règles & Matériel / Rules & Assets
 
 🎥 **Aperçu rapide :** [Voir les règles en 5 mn (Vidéo)](https://youtu.be/a39c2wJPorA)  
-📖 **Règles détaillées (FR) :** [Consulter le livret au format PDF](https://github.com/LucasBorboleta/Terre-de-Barons/tree/main/Terre-de-Barons-les-regles.pdf)  
-🕹️ **Jouer en ligne :** <img src="https://github.com/LucasBorboleta/Terre-de-Barons/tree/main/pictures/Tabletopia-Logo.png" width="20px" align="center"/> [Playtest "Land of Barons" on Tabletopia](https://tabletopia.com/games/land-of-barons-fdva5w/680x340) *(Setup Français + English Setup)*  
+📖 **Règles détaillées (FR) :** [Consulter le livret au format PDF](https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/Terre-de-Barons-les-regles.pdf)  
+🕹️ **Jouer en ligne :** <img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Tabletopia-Logo.png" width="20px" align="center"/> [Playtest "Land of Barons" on Tabletopia](https://tabletopia.com/games/land-of-barons-fdva5w/680x340) *(Setup Français + English Setup)*  
 
 **English Rulebook ⚠️**  
-📖 **Rules (EN) :** [Read the PDF rulebook in English](https://github.com/LucasBorboleta/Terre-de-Barons/tree/main/Land-of-Barons-the-Rules.pdf)  
+📖 **Rules (EN) :** [Read the PDF rulebook in English](https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/Land-of-Barons-the-Rules.pdf)  
 *Please note: The English translation is currently out of date. Refer to the French PDF for the most recent mechanics and balancing.*
 
 ---
@@ -42,7 +42,7 @@ The game ends with an immediate victory if a player establishes Supremacy (18 po
 | ⏱️ **Durée**   | 60 minutes      |      | Tactique    |      | Chaîne de commandement |
 | 🎯 **Public**  | Joueurs initiés |      | Logistique  |      | Gestion de main        |
 
-> ![](https://github.com/LucasBorboleta/Terre-de-Barons/tree/main/pictures/CC-BY-NC-SA.png) *Terre de Barons, règles d'un jeu pour 2 à 4 joueurs. Copyright (C) 2023 [lucas.borboleta@free.fr](mailto:lucas.borboleta@free.fr) ; licence Creative Commons BY-NC-SA*
+> ![](https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/CC-BY-NC-SA.png) *Terre de Barons, règles d'un jeu pour 2 à 4 joueurs. Copyright (C) 2023 [lucas.borboleta@free.fr](mailto:lucas.borboleta@free.fr) ; licence Creative Commons BY-NC-SA*
 
 ## 💡 Genèse et inspirations
 
@@ -50,7 +50,7 @@ Le concept du choix d'un ordre de dispersion/concentration/recrutement depuis un
 
 ## 📸 Situations de jeu
 
-<img src="https://github.com/LucasBorboleta/Terre-de-Barons/tree/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-19.jpg" style="zoom:100%;" />
-<img src="https://github.com/LucasBorboleta/Terre-de-Barons/tree/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-07.jpg" style="zoom:100%;" />
-<img src="https://github.com/LucasBorboleta/Terre-de-Barons/tree/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-30.jpg" style="zoom:100%;" />
-<img src="https://github.com/LucasBorboleta/Terre-de-Barons/tree/main/pictures/logo-5.png" style="zoom:100%;" />
+<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-19.jpg" style="zoom:100%;" />
+<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-07.jpg" style="zoom:100%;" />
+<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-30.jpg" style="zoom:100%;" />
+<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/logo-5.png" style="zoom:100%;" />
