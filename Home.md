@@ -52,6 +52,8 @@ Le concept du choix d'un ordre de dispersion/concentration/recrutement depuis un
 
 ## 📸 Situations de jeu
 
+<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Situations/Terre-de-Barons-Lucas-vs-Fox-2026-1121-1710-31.jpg" style="zoom:100%;" />
+<img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Situations/Terre-de-Barons-Lucas-vs-Fox-2026-1121-1710-40.jpg" style="zoom:100%;" />
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-19.jpg" style="zoom:100%;" />
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-07.jpg" style="zoom:100%;" />
 <img src="https://github.com/LucasBorboleta/Terre-de-Barons/blob/main/pictures/Situations/Terre-de-Barons-Situations-2026-0312-1347-30.jpg" style="zoom:100%;" />
